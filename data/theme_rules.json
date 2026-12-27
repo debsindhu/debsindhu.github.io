@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "scientific-ai",
+      "label": "Scientific AI",
+      "color": "#087f79",
+      "keywords": [
+        "\\b(?:artificial intelligence|machine learning|deep[ -]learning|self[ -]supervised|reinforcement learning|generative model|generative networks?|language[ -]models?|foundation models?|transformers?|neural networks?|deep clustering|deep embeddings?|gan[s]?|inverse (?:molecular )?design|molecular design|cheminformatics|compound generation|source inversion|model provenance|homology search|prottrans|ml/mm|evolutionary diffusion|evodiffmol|rlmollm|aisd)\\b"
+      ]
+    },
+    {
+      "id": "biophysics",
+      "label": "Computational Biophysics",
+      "color": "#326bb7",
+      "keywords": [
+        "\\b(?:bio[ -]?molecular|biophysics|proteins?|protein folding|enzymes?|enzyme engineering|membranes?|lipids?|lipidomes?|lipidlure|rna|trna|dna|kr[ -]?as|rhodopsin|gpcr|g[ -]protein|lactamases?|hemocyanin|glycosyltransferases?|glucocerebrosidase|neurofibromin|cellular senescence|sars[ -]cov[ -]2|coronavirus|covid[ -]19|ligand.binding|proteases?|drug delivery|drug discovery|therapeutic targets?|radionuclide therapy|actinium|dota|pantoea|microbiome|crispr|agent[ -]based model)\\b"
+      ]
+    },
+    {
+      "id": "polymers",
+      "label": "Soft Matter & Materials",
+      "color": "#8655b5",
+      "keywords": [
+        "\\b(?:polymers?|polymeric|polyelectrolytes?|poly[ -]electrolytes?|polyethylene|polypropylene|polystyrene|ionenes?|ionomers?|polyacrylate|polyacrylic|nanocomposites?|nano[ -]composites?|nanodiamonds?|soft matter|complex fluids?|charged (?:hydrophobic species|polymers?|macromolecules?)|hydrophobic ions?|ions hydrophobes|aqueous solutions? of (?:tetra|ionenes)|tetrabutylammonium|tetraalkylammonium|choline bromide|choline dynamics|electrolytes?|surfactants?|detergents?|micelles?|colloids?|glass transition|viscoelastic|severe confinement|optoelectronic|electrochromic|graphite|battery materials|homo[ -]lumo)\\b",
+        "\\bpoly\\s*\\("
+      ]
+    },
+    {
+      "id": "experiments",
+      "label": "Experiment & HPC",
+      "color": "#bd6531",
+      "keywords": [
+        "\\b(?:neutrons?|x[ -]rays?|scattering|waxs|calorimetric|cryo[ -]?em|electron microscopy|4d stem|experimental|high[ -]performance computing|hpc|supercomputers?|exascale|leadership[ -]class|edge computing|large[ -]scale molecular|deepdrivemd|scientific computing|scientific knowledge|computational infrastructure|force[ -]field parameters|scientific workflows?)\\b"
+      ]
+    }
+  ],
+  "title_overrides": {
+    "sourceinversionfindingsourcesthroughinternallanguagemodelrepresentations": [
+      "scientific-ai"
+    ],
+    "cahscontextawarehomologysearch": [
+      "scientific-ai",
+      "biophysics"
+    ],
+    "evodiffmolevolutionarydiffusionframeworkfor3dmoleculardesignwithoptimizedproperties": [
+      "scientific-ai"
+    ],
+    "actiniumdotacoordinationinwaterfromhybridmlmmstructurefreeenergiesandwaterexchangepathways": [
+      "scientific-ai",
+      "biophysics"
+    ],
+    "agingasmetadiseaseacomprehensiveframeworkintegratingsettheorywithcellularsenescenceascausalnexus": [
+      "biophysics"
+    ],
+    "leveragingnaturallanguageprocessingandgenerativemodelsinmolecularchemistrypropertypredictionandnovelcompoundgeneration": [
+      "scientific-ai"
+    ],
+    "rlmollmreinforcementlearningenhancedlanguagemodelframeworkforinversemoleculardesign": [
+      "scientific-ai"
+    ],
+    "bps2025predictingmembranepermeabilitywiththelipidlurepipeline": [
+      "biophysics"
+    ],
+    "enhancingmoleculardesignefficiencyunitinglanguagemodelsandgenerativenetworkswithgeneticalgorithms": [
+      "scientific-ai"
+    ],
+    "transferringamolecularfoundationmodelforpolymerpropertypredictions": [
+      "scientific-ai",
+      "polymers"
+    ],
+    "deeplearningworkflowfortheinversedesignofmoleculeswithspecificoptoelectronicproperties": [
+      "scientific-ai",
+      "polymers"
+    ],
+    "structuralcharacterizationofanintrinsicallydisorderedproteincomplexusingintegratedsmallangleneutronscatteringandcomputing": [
+      "biophysics",
+      "experiments"
+    ],
+    "adaptivelanguagemodeltrainingformoleculardesign": [
+      "scientific-ai"
+    ],
+    "gatinginteractionssteerloopconformationalchangesintheactivesiteofthel1metallolactamase": [
+      "biophysics"
+    ],
+    "authorresponsegatinginteractionssteerloopconformationalchangesintheactivesiteofthel1metallolactamase": [
+      "biophysics"
+    ],
+    "computationalworkflowforacceleratedmoleculardesignusingquantumchemicalsimulationsanddeeplearningmodels": [
+      "scientific-ai",
+      "polymers"
+    ],
+    "languagemodelsforthepredictionofsarscov2inhibitors": [
+      "scientific-ai",
+      "biophysics"
+    ],
+    "securecollaborativeenvironmentforseamlesssharingofscientificknowledge": [
+      "experiments"
+    ],
+    "automatinggeneticalgorithmmutationsformoleculesusingamaskedlanguagemodel": [
+      "scientific-ai"
+    ],
+    "aisdhomolumo": [
+      "scientific-ai",
+      "polymers"
+    ],
+    "howdistinctstructuralflexibilitywithinsarscov2spikeproteinrevealspotentialtherapeutictargets": [
+      "biophysics"
+    ],
+    "applicationofmachinelearningtechniquestoanagentbasedmodelofpantoea": [
+      "scientific-ai",
+      "biophysics"
+    ],
+    "theroleofhydrophobicnodesinthedynamicsofclassalactamases": [
+      "biophysics"
+    ],
+    "intersubunitdynamicscontrolstunnelformationduringtheoxygenationprocessinhemocyaninhexamers": [
+      "biophysics"
+    ],
+    "buildinganedgecomputinginfrastructureforrapidmultidimensionalelectronmicroscopy": [
+      "experiments"
+    ],
+    "prottranstowardunderstandingthelanguageoflifethroughselfsupervisedlearning": [
+      "scientific-ai",
+      "biophysics"
+    ],
+    "dynamicprofilingofcoronavirus3clmproproteaseligandbindingsites": [
+      "biophysics"
+    ],
+    "usingganswithadaptivetrainingdatatosearchfornewmolecules": [
+      "scientific-ai"
+    ],
+    "characterizingkrasmembranestructuresbydatadrivenmoleculardocking": [
+      "biophysics"
+    ],
+    "supercomputerbasedensembledockingdrugdiscoverypipelinewithapplicationtocovid19": [
+      "biophysics",
+      "experiments"
+    ],
+    "uncoveringamembranedistalconformationofkrasavailabletorecruitraftotheplasmamembrane": [
+      "biophysics"
+    ],
+    "structurebasedenzymeengineeringimprovesdonorsubstraterecognitionofarabidopsisthalianaglycosyltransferases": [
+      "biophysics"
+    ],
+    "prottranstowardscrackingthelanguageoflifescodethroughselfsuperviseddeeplearningandhighperformancecomputing": [
+      "scientific-ai",
+      "biophysics",
+      "experiments"
+    ],
+    "prottranstowardscrackingthelanguageoflifescodethroughselfsupervisedlearning": [
+      "scientific-ai",
+      "biophysics"
+    ],
+    "distinctstructuralflexibilitywithinsarscov2spikeproteinrevealspotentialtherapeutictargets": [
+      "biophysics"
+    ],
+    "deepgenerativemodeldrivenproteinfoldingsimulations": [
+      "scientific-ai",
+      "biophysics"
+    ],
+    "biochemicalandstructuralanalysesrevealthatthetumorsuppressorneurofibrominnf1formsahighaffinitydimer": [
+      "biophysics"
+    ],
+    "visualanalyticsfordeepembeddingsoflargescalemoleculardynamicssimulations": [
+      "scientific-ai",
+      "biophysics",
+      "experiments"
+    ],
+    "deepdrivemddeeplearningdrivenadaptivemolecularsimulationsforproteinfolding": [
+      "scientific-ai",
+      "biophysics",
+      "experiments"
+    ],
+    "abstract3373identificationofkrasmembraneboundstatesusinganintegratedcomputationalandexperimentalapproach": [
+      "biophysics",
+      "experiments"
+    ],
+    "towardsnativeexecutionofdeeplearningonaleadershipclasshpcsystem": [
+      "scientific-ai",
+      "experiments"
+    ],
+    "towardsexascalebiomolecularsimulationswithartificialintelligenceworkflows": [
+      "scientific-ai",
+      "biophysics",
+      "experiments"
+    ],
+    "mechanismofglucocerebrosidaseactivationanddysfunctioningaucherdiseaseunraveledbymoleculardynamicsanddeeplearning": [
+      "scientific-ai",
+      "biophysics"
+    ],
+    "structuralfluctuationsinrhodopsinactivationrevealedbyneutronscattering": [
+      "biophysics",
+      "experiments"
+    ],
+    "dynamicaldisparitybetweenhydrationshellwaterandrnainahydratedrnasystem": [
+      "biophysics"
+    ],
+    "deepclusteringofproteinfoldingsimulations": [
+      "scientific-ai",
+      "biophysics"
+    ],
+    "smallangleneutronscatteringrevealsenergylandscapeforrhodopsinphotoactivation": [
+      "biophysics",
+      "experiments"
+    ],
+    "acomparativestudyofsolventdynamicsincholinebromideaqueoussolutionusingcombinationofneutronscatteringtechniqueandmoleculardynamicssimulation": [
+      "polymers",
+      "experiments"
+    ],
+    "deepdivingintothecomparativestudyofcholinedynamicsusingmoleculardynamicssimulationandneutronscatteringtechnique": [
+      "polymers",
+      "experiments"
+    ],
+    "influenceofmolecularshapeonselfdiffusionundersevereconfinementamoleculardynamicsstudy": [
+      "polymers"
+    ],
+    "identifyingmetastablestatesofproteinfoldingwithdeepclusteringtechniques": [
+      "scientific-ai",
+      "biophysics"
+    ],
+    "effectofmolecularshapeonrotationundersevereconfinement": [
+      "polymers"
+    ],
+    "anautomatedanalysisworkflowforoptimizationofforcefieldparametersusingneutronscatteringdata": [
+      "experiments"
+    ],
+    "ligandinduceddynamicalchangeofgproteincoupledreceptorrevealedbyneutronscattering": [
+      "biophysics",
+      "experiments"
+    ],
+    "balancebetweenproteinsoftnessandrigidityassessedbyinelasticxrayscattering": [
+      "biophysics",
+      "experiments"
+    ],
+    "collectiveexcitationsinproteinasameasureofbalancebetweenitssoftnessandrigidity": [
+      "biophysics"
+    ],
+    "quasielasticneutronscatteringrevealsligandinducedproteindynamicsofagproteincoupledreceptor": [
+      "biophysics",
+      "experiments"
+    ],
+    "enhanceddynamicsofhydratedtrnaonnanodiamondsurfacesacombinedneutronscatteringandmdsimulationstudy": [
+      "biophysics",
+      "polymers",
+      "experiments"
+    ],
+    "effectofnanodiamondsurfacesondrugdeliverysystems": [
+      "biophysics",
+      "polymers"
+    ],
+    "behaviorofaqueoustetrabutylammoniumbromideacombinedapproachofmicroscopicsimulationandneutronscattering": [
+      "polymers",
+      "experiments"
+    ],
+    "slowdomainmotionsofanoligomericproteinfromdeepseahyperthermophileprobedbyneutronspinecho": [
+      "biophysics",
+      "experiments"
+    ],
+    "textbfeffectsofpressureonthedynamicsofahyperthermophilicproteinrevealedbyquasielasticneutronscattering": [
+      "biophysics",
+      "experiments"
+    ],
+    "singlechaindynamicstructurefactoroflinearpolymersinanallpolymernanocomposite": [
+      "polymers"
+    ],
+    "neutronscatteringrevealsproteinfluctuationsingpcractivation": [
+      "biophysics",
+      "experiments"
+    ],
+    "effectsofpressureonthedynamicsofanoligomericproteinfromdeepseahyperthermophile": [
+      "biophysics"
+    ],
+    "smallangleneutronandxrayscatteringrevealconformationalchangesinrhodopsinactivation": [
+      "biophysics",
+      "experiments"
+    ],
+    "effectofnanodiamondsurfacesontrnadynamicsstudiedbyneutronscatteringandmdsimulations": [
+      "biophysics",
+      "polymers",
+      "experiments"
+    ],
+    "rhodopsinphotoactivationdynamicsrevealedbyquasielasticneutronscattering": [
+      "biophysics",
+      "experiments"
+    ],
+    "smallangleneutronandxrayscatteringrevealconformationaldifferencesindetergentsaffectingrhodopsinactivation": [
+      "biophysics",
+      "polymers",
+      "experiments"
+    ],
+    "probingthedomainmotionsofanoligomericproteinfromdeepseahyperthermophilebyneutronspinecho": [
+      "biophysics",
+      "experiments"
+    ],
+    "aqueoussolutionsoftetraalkylammoniumhalidesionhydrationdynamicsandionioninteractionsinlightofstericeffects": [
+      "polymers"
+    ],
+    "investigationofananocompositeof75wtpolymethylmethacrylatenanoparticleswith25wtpolyethyleneoxidelinearchainsaquasielaticneutronscatteringcalorimetricandwaxsstudy": [
+      "polymers",
+      "experiments"
+    ],
+    "microscopicdynamicsinnanocompositesofpolyethyleneoxideandpolymethylmethacrylatesoftnanoparticlesaquasielasticneutronscatteringstudy": [
+      "polymers",
+      "experiments"
+    ],
+    "studyoftetrabutylammoniumbromideinaqueoussolutionbyneutronscattering": [
+      "polymers",
+      "experiments"
+    ],
+    "aqueoussolutionsofionenesinteractionsandcounterionspecificeffectsasseenbyneutronscattering": [
+      "polymers",
+      "experiments"
+    ],
+    "dynamicsofpolymerpolymernanocomposites": [
+      "polymers"
+    ],
+    "studyofmicroscopicdynamicsofcomplexfluidscontainingchargedhydrophobicspeciesbyneutronscatteringcoupledwithmoleculardynamicssimulations": [
+      "polymers",
+      "experiments"
+    ],
+    "etudedeladynamiquedionshydrophobesensolutionsaqueusespardiffusiondeneutronsetparsimulationnumrique": [
+      "polymers",
+      "experiments"
+    ]
+  }
+}

@@ -1,17 +1,20 @@
 ---
 layout: page
-title: Debsindhu Bhowmik
-subtitle: Computational Scientist | Oak Ridge National Laboratory  
-use-site-title: true
+title: "Open Positions"
+subtitle: "Research careers at the intersection of computation, physics and biology"
+section: "Opportunities"
+permalink: /open_position/
+hero_image: /assets/img/science-mentoring.webp
 ---
 
-### **Open Position with us**      
+<nav class="page-jumps" aria-label="On this page"><a href="#positions">Positions</a><a href="#candidate-profile">Candidate profile</a><a href="#apply">How to apply</a></nav>
 
-- **Postdoctoral Research Associate/ Post Masters/ Post Bachelors**:   
+<p class="section-lead">I welcome inquiries from scientists who are curious about physical mechanisms, computational methods and the possibilities of AI-enabled discovery. The best collaborations begin with a question worth investigating.</p>
+<div class="opportunity-grid">
+<article id="positions" class="opportunity-card"><img class="" src="/assets/img/project-hpc.webp" alt="HPC scientific computing" loading="lazy"><div><h2>Postdoctoral researchers</h2><p>Develop computational and AI-based approaches to scientific challenges in molecular, cellular and materials systems. Experience in simulation, physical chemistry, computational biology, machine learning or HPC is particularly relevant.</p></div></article>
+<article class="opportunity-card"><img class="" src="/assets/img/project-ai.webp" alt="Molecular design concept" loading="lazy"><div><h2>Post-master's and post-bachelor's research</h2><p>Contribute to interdisciplinary research, build skills in modeling and data analysis, and learn how to develop reproducible scientific workflows.</p></div></article></div>
+<h2 id="candidate-profile">What I look for</h2><div class="research-techniques"><section><h3>Scientific strengths</h3><ul><li>Physics, chemistry, materials or biological sciences</li><li>Computational modeling, ML and scientific programming</li><li>Curiosity about mechanisms and quantitative evidence</li></ul></section><section><h3>Research mindset</h3><ul><li>Independent thinking and problem solving</li><li>Collaborative, reproducible research practice</li><li>Willingness to learn across disciplinary boundaries</li></ul></section></div>
+<h2 id="apply">How to explore a position</h2><p>Send a CV and a concise description of your research interests if you would like to discuss alignment with my work. Openings, eligibility, deadlines and hiring decisions depend on official ORNL postings.</p><p><a class="btn dark" href="https://jobs.ornl.gov/">Browse ORNL careers</a> <a class="btn outline" href="/contact/">Contact me</a></p>
 
-    * Working at ORNL is exciting and fun. We work here in many different projects that may or may not be inter-connected but most of the time (if not always) they are cutting-edge science. If you have experience in computation/ modelling/ simulation/ machine learning/ deep learning techniques and/ or have worked on physical chemistry/ chemical physics/ computational biology/ complex system/ soft matter/ Proteomics/ genomics or in related domain that would be advantegeous. But the most important requirement is to have the quality of working and thinking independently. So if you think you are up for the challenge please drop me an email with your CV & what you like to work on. We will proceed from there.
-    
-    * Specific position:
-       * [postdoc position](https://lnkd.in/d6MXQSkq): Join Oak Ridge National Laboratory, the largest US Department of Energy (DOE) science and energy laboratory, and become part of groundbreaking research in energy and security. We are currently searching for a highly motivated Postdoctoral Research Associate to join our Multiscale Biomedical Systems Group in the Computational Sciences & Engineering Division. In this role, you will be at the forefront of cutting-edge computational science projects spanning biophysics, chemistry, and materials. Your main focus will be on developing and validating integrated computational models at the molecular, cellular, and tissue scales, incorporating genetic signatures. Collaborating with interdisciplinary researchers, esteemed scientists, and external partners, you will enhance your scientific profile and contribute to the key missions of the DOE Office of Science. With access to state-of-the-art resources and mentorship, you will have the opportunity to utilize your expertise in computational modeling and simulation, deep learning frameworks, programming languages, and high-performance computing. If you have a strong analytical and problem-solving mindset and are passionate about making a tangible impact in the biomedical field, this position provides an exceptional chance to advance your career and contribute to transformative solutions for pressing challenges. #postdocposition #modelingandsimulation #AI #deeplearning #hpc #moleculardynamics #ABM
-          *  link to apply: [https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-Atomic-and-Cellular-Modeling-with-HPC-and-AI-TN-37830/1052385100/](https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-Atomic-and-Cellular-Modeling-with-HPC-and-AI-TN-37830/1052385100/)     
-
+<h2>What working together means</h2>
+<p>We value scientific curiosity, careful reasoning, reproducible methods and collaborative problem solving. Research directions span computational biophysics, scientific AI and molecular materials. Please include a brief description of your interests and relevant experience when contacting me; openings depend on available programs and funding.</p>

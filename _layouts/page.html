@@ -1,19 +1,10 @@
 ---
 layout: base
 ---
-
-{% include header.html type="page" %}
-
-<div class="container" role="main">
-  <div class="row">
-    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-      {{ content }}
-	    {% if page.comments %}
-        <div class="disqus-comments">
-	        {% include disqus.html %}
-        </div>
-	        {% include fb-comment.html %}
-	    {% endif %}
-    </div>
-  </div>
-</div>
+<main id="main">
+  <section class="page-heading"><div class="shell page-heading-inner">
+    <div><p class="eyebrow">{{ page.section | default: "Academic Portfolio" }}</p><h1>{{ page.title }}</h1><p>{{ page.subtitle }}</p></div>
+    {% if page.hero_image %}<img src="{{ site.baseurl }}{{ page.hero_image }}" alt="" class="page-image">{% endif %}
+  </div></section>
+  <div class="shell article-layout"><article class="prose">{{ content }}</article></div>
+</main>

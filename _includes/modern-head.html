@@ -1,0 +1,25 @@
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}{% unless page.url == "/" %} | {{ site.title | escape }}{% endunless %}</title>
+<meta name="description" content="{{ page.subtitle | default: site.description | escape }}">
+<meta name="author" content="{{ site.author.name | escape }}">
+<link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+<link rel="alternate" type="application/rss+xml" href="{{ site.baseurl }}/feed.xml">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ page.subtitle | default: site.description | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}{{ page.hero_image | default: '/assets/img/publications-living-science.webp' }}">
+<meta name="twitter:card" content="summary_large_image">
+{% if page.url == "/" or page.url == "/profile/" %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Debsindhu Bhowmik","url":{{ site.url | jsonify }},"jobTitle":"Computational Scientist","affiliation":{"@type":"Organization","name":"Oak Ridge National Laboratory"},"sameAs":["https://orcid.org/0000-0001-7770-9091","https://scholar.google.com/citations?user=nHwDs_sAAAAJ"]}</script>
+{% endif %}
+<meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/site.css">
+{% if site.google_analytics_ga4 and site.google_analytics_ga4 != empty %}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics_ga4 }}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ site.google_analytics_ga4 }}');</script>
+{% else %}{% include gtag.html %}{% endif %}
+{% include gtm_head.html %}
+{% if site.matomo %}{% include matomo.html %}{% endif %}
+</head>

@@ -4,7 +4,7 @@
 # baseurl is the website's URL without the hostname
 
 # If you are building a simple GitHub user page (http://username.github.io) then use these settings:
-url: "http://debsindhu.github.io"
+url: "https://debsindhu.com"
 baseurl: ""
 
 # If you are building a GitHub project page then use these settings:
@@ -17,7 +17,7 @@ baseurl: ""
 title: Debsindhu Bhowmik
 
 # Short description of your site
-description: Personal Website | Homepage
+description: Computational Biophysics, Scientific AI & Molecular Engineering
 
 # --- Navigation bar options --- #
 
@@ -120,6 +120,8 @@ share-links-active:
 
 # Fill in your Google Analytics gtag.js ID to track your website using gtag
 gtag: "UA-125400111-1"
+# Set a GA4 web-stream Measurement ID (G-...) here to enable current analytics.
+google_analytics_ga4: ""
 
 # Fill in your Google Analytics ID to track your website using GA
 google_analytics: "UA-125400111-1"
@@ -192,13 +194,17 @@ link-tags: true
 # Exclude these files from production site
 exclude:
   - CHANGELOG.md
-  - CNAME
   - Dockerfile
   - Gemfile
   - Gemfile.lock
   - LICENSE
   - README.md
   - Vagrantfile
+  - docs
+  - scripts
+  - tests
+  - img/fig.pptx
+  - .github
 
 # prose.io config
 prose:

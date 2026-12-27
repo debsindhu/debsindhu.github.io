@@ -1,0 +1,95 @@
+{
+  "Generative AI": [
+    "language model",
+    "generative",
+    "diffusion",
+    "transformer",
+    "reinforcement learning",
+    "foundation model"
+  ],
+  "Molecular Design": [
+    "molecular design",
+    "inverse design",
+    "molecule design",
+    "compound generation",
+    "cheminformatics"
+  ],
+  "Drug Discovery": [
+    "drug",
+    "inhibitor",
+    "therapeutic",
+    "docking",
+    "sars-cov-2"
+  ],
+  "Protein AI": [
+    "protein",
+    "folding",
+    "homology",
+    "prottrans"
+  ],
+  "Computational Biophysics": [
+    "molecular dynamics",
+    "biophysics",
+    "protein dynamics",
+    "membrane",
+    "lipid",
+    "biomolecular"
+  ],
+  "Polymers & Polyelectrolytes": [
+    "polymer",
+    "polyelectrolyte",
+    "poly(ethylene",
+    "polyethylene",
+    "polypropylene",
+    "polystyrene",
+    "ionomer",
+    "polyacrylate",
+    "polyacrylic",
+    "macromolecular chain",
+    "charged macromolecule",
+    "polymer nanocomposite",
+    "polymer nano-composite",
+    "ionene",
+    "poly(methyl methacrylate)",
+    "poly electrolyte",
+    "poly-electrolyte",
+    "charged polymer",
+    "polymeric"
+  ],
+  "Soft Matter & Materials": [
+    "soft matter",
+    "nanocomposite",
+    "nano-composite",
+    "glass transition",
+    "viscoelastic",
+    "colloid",
+    "micelle",
+    "surfactant",
+    "electrochromic"
+  ],
+  "HPC": [
+    "supercomputer",
+    "high performance computing",
+    "high-performance computing",
+    "summit",
+    "frontier"
+  ],
+  "Neutron/X-ray": [
+    "neutron",
+    "x-ray",
+    "scattering",
+    "inelastic",
+    "quasielastic"
+  ],
+  "Radiopharmaceuticals": [
+    "actinium",
+    "dota",
+    "radionuclide",
+    "radiopharmaceutical"
+  ],
+  "Scientific Data & Provenance": [
+    "source inversion",
+    "provenance",
+    "scientific data"
+  ]
+}

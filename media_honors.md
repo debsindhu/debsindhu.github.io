@@ -1,13 +1,23 @@
 ---
 layout: page
-title: Debsindhu Bhowmik
-subtitle: Computational Scientist | Oak Ridge National Laboratory  
-use-site-title: true
+title: "Honors, Awards & Media"
+subtitle: "Recognition, awards and public highlights"
+section: "About"
+permalink: /media_honors/
+hero_image: /assets/img/journals.webp
 ---
+
+<div class="editorial-grid"><article class="editorial-card"><img src="/assets/img/project-covid.webp" alt="Conceptual scientific illustration" loading="lazy"><div><h3>COVID-19 research</h3><p>Supercomputing and AI research highlighted in 2020–2022, including a 2021 Gordon Bell Special Prize nomination.</p></div></article>
+<article class="editorial-card"><img src="/assets/img/project-ai.webp" alt="Conceptual scientific illustration" loading="lazy"><div><h3>AI-enabled molecular design</h3><p>Research highlights on adaptive language models and generative molecular design, 2021–2022.</p></div></article>
+<article class="editorial-card"><img src="/assets/img/project-rna.webp" alt="Conceptual scientific illustration" loading="lazy"><div><h3>Molecular transport and nanomedicine</h3><p>ORNL and DOE highlighted tRNA–nanodiamond research in 2017.</p></div></article></div>
+
+<section class="recognition-intro"><h2>Recognition &amp; research impact</h2><p>These honors and media coverage reflect collective scientific work, methodological innovation and professional service. Explore the related <a href="/projects/">research projects</a> and <a href="/profile/#leadership">scientific leadership profile</a> for the contributions behind the recognition.</p></section>
 
 ### **Honors**   
 
 * Honors/ Awards   
+    * 2026: Service Award, Oak Ridge National Laboratory  
+    * 2025: Peer Reviewer Award  
     * 2021: Distinguished Technical contribution, CSED, Oak Ridge National Laboratory 
     * 2021: Gordon Bell Special Prize Nomination 
     * 2021: Service Award, Oak Ridge National Laboratory  
