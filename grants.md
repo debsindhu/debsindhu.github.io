@@ -38,35 +38,40 @@ This page highlights selected research projects, awards and computing allocation
 
 <details class="awards-details" id="funding-table" open><summary>Selected awards and allocations</summary>
 
-Funding is shown in millions of US dollars (M), rounded to two decimal places where appropriate. Amounts smaller than $0.01 M are expressed in scientific notation to retain their value. For rounded entries, the more precise listed amount is available in the table cell tooltip. Computing allocations are expressed in thousands (k) of node-hours. Figures represent project-level or consortium-level amounts and are approximate where indicated; they should not be interpreted as individual awards or personal allocations. Computing resources are reported separately from monetary funding. The listed role distinguishes leadership and collaborative contributions.
+<p>Funding is shown in millions of US dollars (M), rounded to two decimal places where appropriate. Amounts smaller than $0.01 M are expressed in scientific notation to retain their value. For rounded entries, the more precise listed amount is available in the table cell tooltip. Computing allocations are expressed in thousands (k) of node-hours. Figures represent project-level or consortium-level amounts and are approximate where indicated; they should not be interpreted as individual awards or personal allocations. Computing resources are reported separately from monetary funding. The listed role distinguishes leadership and collaborative contributions.</p>
 
-| Source | Project or research program | Role | Fiscal year(s) | Funding or allocation |   
-| :------ | :--- | :--- | :--- | :--- | 
-| DOE BER | Intelligent Design Assistant for Enzyme Discovery and Biosynthetic Pathway Optimization (IDeA) | Co-PI | FY26–27 | ~$4.00 M |
-| DOE ASCR / Genesis | Source Inversion: A Composable Provenance Module for Scientific Foundation Models | Co-PI | FY26–27 | ~$0.65 M |
-| Director’s R&D / LDRD | Critical Minerals and Materials — battery-grade graphite manufacturing | Co-PI; computational lead | FY27–28 | ~$0.65 M |
-| DOE CCP3.0 | AI- and data-driven critical materials discovery and optimization | Key personnel | FY27–29 | ~$15.00 M |
-| DARPA | NODES — biomolecular ensemble and functional evaluation | Contributor | FY26–27 | ~$0.95 M (Phase 1) |
-| LDRD/DOE | Project: _In-Silico Targeted Radionuclide Therapy: Designing Inhibitor-Chelator Conjugates_ | Lead PI | FY24–26 | ~$0.40 M |
-| DOE OLCF | Project: _Large-scale Simulations of Functional Lipidomic Asymmetry and Membrane Permeability_ | Lead PI | FY24–25 | 20k Frontier, 5k Andes node-hours |
-| DOE INCITE | Project: _Elastic properties of complex lipidomes_ | Co-I | FY25 | 766k Frontier, 5k Andes node-hours |
-| DOE | Project: _Low-dose Understanding, Cellular Insights, and Molecular Discoveries (LUCID)_ | Co-I | FY24 | ~$2.00 M |
-| LDRD/DOE | Project: _AISD: AI for Scientific Design & Discovery_ | Co-I | FY22–23 | ~$1.60 M |
-| DOE INCITE | Project: _Scalable Transformer Language Models for Drug Discovery_ | Co-I | FY22 | 390k Summit node-hours |
-| LDRD/DOE | Project: _Multiscale Computational Framework for Precision Dosimetry_ | Contributor | FY22–23 | ~$0.50 M |
-| LDRD/DOE | Project: _Automated microscopy: 4D STEM and physics discovery_ | Co-I | FY22–24 | <span title="Listed amount: ~$1.855 M" data-amount-m="1.855">~$1.86 M</span> |
-| DOE | Project: _High Performance and reduced-cost manufacturability of electrochromic (EC) devices_ | Co-PI | FY22 | ~$0.30 M |
-| DOE | Project: _Data-centric Approach to the Design of Novel Therapeutics Against COVID-19_ | Co-I | FY21 | ~$0.50 M |
-| DOE | Project: _Exploration of the Potential for Artificial Intelligence and Machine Learning to Advance Low-Dose Radiation Biology Research (RadBio-AI)_ | Co-I | FY21–23 | ~$5.00 M |
-| NCI/DOE | Project: _Joint Design of Advanced Computing Solutions for Cancer_ | ORNL technical lead | FY17–23 | ~$0.50 M |
-| DOE/NVBL | Project: _National Virtual Biotechnology Laboratory_ | Co-I | FY21 | ~$0.70 M |
-| DOE/IBM (hpc consortium) | Project: _Discovering molecular targets of the human coronavirus with HPC and AI_ | Lead PI | FY20–21 | 250k Summit node-hours |
-| LDRD/DOE | Project: _Flexible privacy-enabled platform for sensitive applications_ | Co-PI | FY20–22 | ~$1.04 M |
-| LDRD/DOE | Project: _Rational CRISPR design for ecological engineering of microbiomes_ | Lead PI | FY19–21 | ~$0.90 M |
-| LDRD/DOE | Project: _Obtaining atomistic insights into flexible biomolecular systems by data-driven integration of cryo-electron microscopy, neutron scattering and molecular simulations_ | Co-PI | FY18–20 | <span title="Listed amount: ~$0.726538 M" data-amount-m="0.726538">~$0.73 M</span> |
-| UMCP/NIST | Travel | sole | FY15 | $5.00 × 10<sup>−4</sup> M |
-| ACNS | Travel | sole | FY14 | $5.00 × 10<sup>−4</sup> M |
-| CFR/CEA | Research Training: _Doctoral thesis_ | sole | FY08–11 | <span title="Listed amount: ~$0.115 M" data-amount-m="0.115">~$0.12 M</span> |
+<table aria-label="Selected research awards and computing allocations">
+  <thead>
+    <tr><th scope="col">Source</th><th scope="col">Project or research program</th><th scope="col">Role</th><th scope="col">Fiscal year(s)</th><th scope="col">Funding or allocation</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>DOE BER</td><td>Intelligent Design Assistant for Enzyme Discovery and Biosynthetic Pathway Optimization (IDeA)</td><td>Co-PI</td><td>FY26–27</td><td>~$4.00 M</td></tr>
+    <tr><td>DOE ASCR / Genesis</td><td>Source Inversion: A Composable Provenance Module for Scientific Foundation Models</td><td>Co-PI</td><td>FY26–27</td><td>~$0.65 M</td></tr>
+    <tr><td>Director’s R&amp;D / LDRD</td><td>Critical Minerals and Materials — battery-grade graphite manufacturing</td><td>Co-PI; computational lead</td><td>FY27–28</td><td>~$0.65 M</td></tr>
+    <tr><td>DOE CCP3.0</td><td>AI- and data-driven critical materials discovery and optimization</td><td>Key personnel</td><td>FY27–29</td><td>~$15.00 M</td></tr>
+    <tr><td>DARPA</td><td>NODES — biomolecular ensemble and functional evaluation</td><td>Contributor</td><td>FY26–27</td><td>~$0.95 M (Phase 1)</td></tr>
+    <tr><td>LDRD/DOE</td><td>Project: <em>In-Silico Targeted Radionuclide Therapy: Designing Inhibitor-Chelator Conjugates</em></td><td>Lead PI</td><td>FY24–26</td><td>~$0.40 M</td></tr>
+    <tr><td>DOE OLCF</td><td>Project: <em>Large-scale Simulations of Functional Lipidomic Asymmetry and Membrane Permeability</em></td><td>Lead PI</td><td>FY24–25</td><td>20k Frontier, 5k Andes node-hours</td></tr>
+    <tr><td>DOE INCITE</td><td>Project: <em>Elastic properties of complex lipidomes</em></td><td>Co-I</td><td>FY25</td><td>766k Frontier, 5k Andes node-hours</td></tr>
+    <tr><td>DOE</td><td>Project: <em>Low-dose Understanding, Cellular Insights, and Molecular Discoveries (LUCID)</em></td><td>Co-I</td><td>FY24</td><td>~$2.00 M</td></tr>
+    <tr><td>LDRD/DOE</td><td>Project: <em>AISD: AI for Scientific Design &amp; Discovery</em></td><td>Co-I</td><td>FY22–23</td><td>~$1.60 M</td></tr>
+    <tr><td>DOE INCITE</td><td>Project: <em>Scalable Transformer Language Models for Drug Discovery</em></td><td>Co-I</td><td>FY22</td><td>390k Summit node-hours</td></tr>
+    <tr><td>LDRD/DOE</td><td>Project: <em>Multiscale Computational Framework for Precision Dosimetry</em></td><td>Contributor</td><td>FY22–23</td><td>~$0.50 M</td></tr>
+    <tr><td>LDRD/DOE</td><td>Project: <em>Automated microscopy: 4D STEM and physics discovery</em></td><td>Co-I</td><td>FY22–24</td><td><span title="Listed amount: ~$1.855 M" data-amount-m="1.855">~$1.86 M</span></td></tr>
+    <tr><td>DOE</td><td>Project: <em>High Performance and reduced-cost manufacturability of electrochromic (EC) devices</em></td><td>Co-PI</td><td>FY22</td><td>~$0.30 M</td></tr>
+    <tr><td>DOE</td><td>Project: <em>Data-centric Approach to the Design of Novel Therapeutics Against COVID-19</em></td><td>Co-I</td><td>FY21</td><td>~$0.50 M</td></tr>
+    <tr><td>DOE</td><td>Project: <em>Exploration of the Potential for Artificial Intelligence and Machine Learning to Advance Low-Dose Radiation Biology Research (RadBio-AI)</em></td><td>Co-I</td><td>FY21–23</td><td>~$5.00 M</td></tr>
+    <tr><td>NCI/DOE</td><td>Project: <em>Joint Design of Advanced Computing Solutions for Cancer</em></td><td>ORNL technical lead</td><td>FY17–23</td><td>~$0.50 M</td></tr>
+    <tr><td>DOE/NVBL</td><td>Project: <em>National Virtual Biotechnology Laboratory</em></td><td>Co-I</td><td>FY21</td><td>~$0.70 M</td></tr>
+    <tr><td>DOE/IBM (hpc consortium)</td><td>Project: <em>Discovering molecular targets of the human coronavirus with HPC and AI</em></td><td>Lead PI</td><td>FY20–21</td><td>250k Summit node-hours</td></tr>
+    <tr><td>LDRD/DOE</td><td>Project: <em>Flexible privacy-enabled platform for sensitive applications</em></td><td>Co-PI</td><td>FY20–22</td><td>~$1.04 M</td></tr>
+    <tr><td>LDRD/DOE</td><td>Project: <em>Rational CRISPR design for ecological engineering of microbiomes</em></td><td>Lead PI</td><td>FY19–21</td><td>~$0.90 M</td></tr>
+    <tr><td>LDRD/DOE</td><td>Project: <em>Obtaining atomistic insights into flexible biomolecular systems by data-driven integration of cryo-electron microscopy, neutron scattering and molecular simulations</em></td><td>Co-PI</td><td>FY18–20</td><td><span title="Listed amount: ~$0.726538 M" data-amount-m="0.726538">~$0.73 M</span></td></tr>
+    <tr><td>UMCP/NIST</td><td>Travel</td><td>sole</td><td>FY15</td><td>$5.00 × 10<sup>−4</sup> M</td></tr>
+    <tr><td>ACNS</td><td>Travel</td><td>sole</td><td>FY14</td><td>$5.00 × 10<sup>−4</sup> M</td></tr>
+    <tr><td>CFR/CEA</td><td>Research Training: <em>Doctoral thesis</em></td><td>sole</td><td>FY08–11</td><td><span title="Listed amount: ~$0.115 M" data-amount-m="0.115">~$0.12 M</span></td></tr>
+  </tbody>
+</table>
 
 
 
