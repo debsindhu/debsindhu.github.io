@@ -1,0 +1,1555 @@
+{
+  "profile": {
+    "name": "Debsindhu Bhowmik",
+    "scholar_url": "https://scholar.google.com/citations?user=nHwDs_sAAAAJ&hl=en",
+    "orcid": "0000-0001-7770-9091",
+    "citations": 6082,
+    "h_index": 22,
+    "i10_index": 36,
+    "publication_count": 85,
+    "last_updated": "2026-12-25"
+  },
+  "citations_by_year": {
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+  },
+  "publications": [
+    {
+      "title": "Source inversion: finding sources through internal language-model representations",
+      "year": 2026,
+      "authors": "Zitao Song, Isaac Hubbard, Alaina Hogan, Marc A. Tunnell, Surya Appana, Zhiyao Xu, Sanchay Devnath, Eric Lee, Debsindhu Bhowmik, Ramakrishnan Kannan, David Francis. Gleich",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "citations": 0,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "CAHS: Context-Aware Homology Search",
+      "year": 2026,
+      "authors": "Swethasree Bhattaram, Debsindhu Bhowmik, Ramakrishnan Kannan",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "type": "Conference-Paper",
+      "citations": 0,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "EvoDiffMol: evolutionary diffusion framework for 3D molecular design with optimized properties",
+      "year": 2026,
+      "authors": "Xiaobo Lin, Logan T. Kearney, Zhaoqian Su, Yunchao Liu, Amit K. Naskar, Debsindhu Bhowmik",
+      "venue": "Journal of Cheminformatics",
+      "type": "Article",
+      "citations": 1,
+      "domains": [
+        "Generative AI",
+        "Molecular Design"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "EvoDiffMol: evolutionary diffusion framework for 3D molecular design with optimized properties",
+      "year": 2026,
+      "authors": "X Lin, Logan T. Kearney, Zhaoqian Su, Yunchao Liu, Amit K. Naskar, Debsindhu Bhowmik",
+      "venue": "Figshare",
+      "type": "Supplementary-Materials",
+      "citations": 0,
+      "domains": [
+        "Generative AI",
+        "Molecular Design"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Actinium–DOTA coordination in water from hybrid ML/MM: Structure, free energies, and water-exchange pathways",
+      "year": 2026,
+      "authors": "John W. Vant, Shahriar N. Khan, Van Giang Ngo, Dmytro Bykov, Debsindhu Bhowmik",
+      "venue": "Artificial Intelligence Chemistry",
+      "type": "Article",
+      "citations": 0,
+      "domains": [
+        "Radiopharmaceuticals"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Aging as Meta-Disease: A Comprehensive Framework Integrating Set Theory with Cellular Senescence as Causal Nexus",
+      "year": 2026,
+      "authors": "Antonei Benjamin Csoka, Ilia Stambler, Michael D. West, Thomas Heinbockel, Debsindhu Bhowmik, Utz Herbig, Susan E. Stair",
+      "venue": "Healthy Ageing and Longevity",
+      "type": "Book-Chapter",
+      "citations": 3,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Leveraging Natural Language Processing and Generative Models in Molecular Chemistry: Property Prediction and Novel Compound Generation",
+      "year": 2025,
+      "authors": "Mood Mohan, Sreelekha Guggilam, Debsindhu Bhowmik, Michelle K. Kidder, Jeremy Christopher Smith",
+      "venue": "ACS Sustainable Chemistry & Engineering",
+      "type": "Article",
+      "citations": 5,
+      "domains": [
+        "Generative AI"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "RLMolLM: Reinforcement Learning-Enhanced Language Model Framework for Inverse Molecular Design",
+      "year": 2025,
+      "authors": "Xiaobo Lin, Debsindhu Bhowmik, Logan T. Kearney, Amit K. Naskar",
+      "venue": "Journal of Chemical Information and Modeling",
+      "type": "Article",
+      "citations": 6,
+      "domains": [
+        "Generative AI",
+        "Molecular Design"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "BPS2025 - Predicting membrane permeability with the LipidLure pipeline",
+      "year": 2025,
+      "authors": "John W. Vant, Maria Batool, Van A. Ngo, Debsindhu Bhowmik",
+      "venue": "Biophysical Journal",
+      "type": "Conference-Abstract",
+      "citations": 0,
+      "domains": [
+        "Computational Biophysics"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "BPS2025 - Predicting membrane permeability with the LipidLure pipeline",
+      "year": 2025,
+      "authors": "John W. Vant, Maria Batool, Van A. Ngo, Debsindhu Bhowmik",
+      "venue": "Biophysical Journal",
+      "type": "Conference-Abstract",
+      "citations": 0,
+      "domains": [
+        "Computational Biophysics"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Enhancing molecular design efficiency: Uniting language models and generative networks with genetic algorithms",
+      "year": 2024,
+      "authors": "Debsindhu Bhowmik, Pei Zhang, Zachary R. Fox, Stephan Irle, John P. Gounley",
+      "venue": "Patterns",
+      "type": "Article",
+      "citations": 22,
+      "domains": [
+        "Generative AI",
+        "Molecular Design"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Transferring a Molecular Foundation Model for Polymer Property Predictions",
+      "year": 2023,
+      "authors": "Pei Zhang, Logan T. Kearney, Debsindhu Bhowmik, Zachary R. Fox, Amit K. Naskar, John P. Gounley",
+      "venue": "Journal of Chemical Information and Modeling",
+      "type": "Article",
+      "citations": 33,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "polymers"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Deep learning workflow for the inverse design of molecules with specific optoelectronic properties",
+      "year": 2023,
+      "authors": "Pilsun Yoo, Debsindhu Bhowmik, Kshitij Mehta, Pei Zhang, Frank Liu, Massimiliano Lupo Pasini, Stephan Irle",
+      "venue": "Scientific Reports",
+      "type": "Article",
+      "citations": 17,
+      "domains": [
+        "Molecular Design"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "polymers"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Structural characterization of an intrinsically disordered protein complex using integrated small‐angle neutron scattering and computing",
+      "year": 2023,
+      "authors": "Serena H. Chen, Kevin L. Weiss, Christopher B. Stanley, Debsindhu Bhowmik",
+      "venue": "Protein Science",
+      "type": "Article",
+      "citations": 15,
+      "domains": [
+        "Protein AI",
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Adaptive language model training for molecular design",
+      "year": 2023,
+      "authors": "Andrew E. Blanchard, Debsindhu Bhowmik, Zachary R. Fox, John P. Gounley, Jens Gläser, Belinda S. Akpa, Stephan Irle",
+      "venue": "Journal of Cheminformatics",
+      "type": "Article",
+      "citations": 23,
+      "domains": [
+        "Generative AI",
+        "Molecular Design"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Gating interactions steer loop conformational changes in the active site of the L1 metallo-β-lactamase",
+      "year": 2023,
+      "authors": "Zhuoran Zhao, Xiayu Shen, Shuang Chen, Jing Gu, Haun Wang, María Fernanda Mojica, Moumita Samanta, Debsindhu Bhowmik, Alejandro J. Vila, Robert A. Bonomo, Shozeb M Haider",
+      "venue": "eLife",
+      "type": "Article",
+      "citations": 12,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Author response: Gating interactions steer loop conformational changes in the active site of the L1 metallo-β-lactamase",
+      "year": 2023,
+      "authors": "Zhuoran Zhao, Xiayu Shen, Shuang Chen, Jing Gu, Haun Wang, María Fernanda Mojica, Moumita Samanta, Debsindhu Bhowmik, Alejandro J. Vila, Robert A. Bonomo, Shozeb M Haider",
+      "venue": "eLife",
+      "type": "Peer-Review",
+      "citations": 0,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Computational Workflow for Accelerated Molecular Design Using Quantum Chemical Simulations and Deep Learning Models",
+      "year": 2022,
+      "authors": "Andrew E. Blanchard, Pei Zhang, Debsindhu Bhowmik, Kshitij Mehta, John P. Gounley, Samuel Temple Reeve, Stephan Irle, Massimiliano Lupo Pasini",
+      "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+      "type": "Conference-Paper",
+      "citations": 0,
+      "domains": [
+        "Molecular Design"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "polymers"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Language models for the prediction of SARS-CoV-2 inhibitors",
+      "year": 2022,
+      "authors": "Andrew E. Blanchard, John P. Gounley, Debsindhu Bhowmik, Mayanka Chandrashekar, Isaac Lyngaas, Shang Bing Gao, Junqi Yin, Aristeidis Tsaris, Feiyi Wang, Jens Gläser",
+      "venue": "The International Journal of High Performance Computing Applications",
+      "type": "Article",
+      "citations": 37,
+      "domains": [
+        "Generative AI",
+        "Drug Discovery"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Computational Workflow for Accelerated Molecular Design Using Quantum Chemical Simulations and Deep Learning Models",
+      "year": 2022,
+      "authors": "Andrew E. Blanchard, Pei Zhang, Debsindhu Bhowmik, Kshitij Mehta, John P. Gounley, Samuel Temple Reeve, Stephan Irle, Massimiliano Lupo Pasini",
+      "venue": "ChemRxiv",
+      "type": "Preprint",
+      "citations": 3,
+      "domains": [
+        "Molecular Design"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "polymers"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Secure Collaborative Environment for Seamless Sharing of Scientific Knowledge",
+      "year": 2022,
+      "authors": "Srikanth B. Yoginath, Mathieu Doucet, Debsindhu Bhowmik, David Heise, Folami T Alamudun, Hong‐Jun Yoon, Christopher B. Stanley",
+      "venue": "Communications in Computer and Information Science",
+      "type": "Conference-Paper",
+      "citations": 1,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Automating Genetic Algorithm Mutations for Molecules Using a Masked Language Model",
+      "year": 2022,
+      "authors": "Andrew E. Blanchard, Mayanka Chandrashekar, Shang Bing Gao, John P. Gounley, Isaac Lyngaas, Jens Gläser, Debsindhu Bhowmik",
+      "venue": "IEEE Transactions on Evolutionary Computation",
+      "type": "Article",
+      "citations": 40,
+      "domains": [
+        "Generative AI",
+        "Molecular Design"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "AISD HOMO-LUMO",
+      "year": 2022,
+      "authors": "Andrew E. Blanchard, John P. Gounley, Debsindhu Bhowmik, Pilsun Yoo, Stephan Irle",
+      "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+      "type": "Dataset",
+      "citations": 8,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "polymers"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Computational Workflow for Accelerated Molecular Design Using Quantum Chemical Simulations and Deep Learning Models",
+      "year": 2022,
+      "authors": "Andrew E. Blanchard, Pei Zhang, Debsindhu Bhowmik, Kshitij Mehta, John P. Gounley, Samuel Temple Reeve, Stephan Irle, Massimiliano Lupo Pasini",
+      "venue": "Communications in Computer and Information Science",
+      "type": "Conference-Paper",
+      "citations": 3,
+      "domains": [
+        "Molecular Design"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "polymers"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "How Distinct Structural Flexibility within SARS-CoV-2 Spike Protein Reveals Potential Therapeutic Targets",
+      "year": 2021,
+      "authors": "Serena H. Chen, M. Todd Young, John P. Gounley, Christopher B. Stanley, Debsindhu Bhowmik",
+      "venue": "IEEE International Conference on Big Data (BigData)",
+      "type": "Conference-Paper",
+      "citations": 6,
+      "domains": [
+        "Drug Discovery",
+        "Protein AI"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Application of Machine Learning Techniques to an Agent-Based Model of Pantoea",
+      "year": 2021,
+      "authors": "Serena H. Chen, Pablo Londoño‐Larrea, Andrew Stephen McGough, Amber N. Bible, Chathika Gunaratne, Pablo Alejandro Araujo Granda, Jennifer L. Morrell‐Falvey, Debsindhu Bhowmik, Miguel Fuentes‐Cabrera",
+      "venue": "Frontiers in Microbiology",
+      "type": "Article",
+      "citations": 28,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "The Role of Hydrophobic Nodes in the Dynamics of Class A β-Lactamases",
+      "year": 2021,
+      "authors": "Edgar Olehnovics, Junqi Yin, Adrià Pérez, Gianni De Fabritiis, Robert A. Bonomo, Debsindhu Bhowmik, Shozeb M Haider",
+      "venue": "Frontiers in Microbiology",
+      "type": "Article",
+      "citations": 17,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Inter-Subunit Dynamics Controls Tunnel Formation During the Oxygenation Process in Hemocyanin Hexamers",
+      "year": 2021,
+      "authors": "Khair Bux, Xiayu Shen, Muhammad Tariq, Junqi Yin, Syed Tarique Moin, Debsindhu Bhowmik, Shozeb M Haider",
+      "venue": "Frontiers in Molecular Biosciences",
+      "type": "Article",
+      "citations": 8,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Building an edge computing infrastructure for rapid multi-dimensional electron microscopy",
+      "year": 2021,
+      "authors": "Debsindhu Bhowmik, Debangshu Mukherjee, Mark P. Oxley, Maxim A Ziatdinov, Stephen Jesse, Sergei V. Kalinin, Olga S. Ovchinnikova",
+      "venue": "Microscopy and Microanalysis",
+      "type": "Article",
+      "citations": 4,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "ProtTrans: Toward Understanding the Language of Life Through Self-Supervised Learning",
+      "year": 2021,
+      "authors": "Ahmed Elnaggar, Michael Heinzinger, Christian Dallago, Ghalia Rehawi, Yu Wang, Llion Jones, Tom Gibbs, Tamas Feher, Christoph M. Angerer, Martin Steinegger, Debsindhu Bhowmik, Burkhard Rost",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "type": "Article",
+      "citations": 3186,
+      "domains": [
+        "Protein AI"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Dynamic Profiling of β-Coronavirus 3CL M pro Protease Ligand-Binding Sites",
+      "year": 2021,
+      "authors": "Eunice Cho, Margarida Rosa, Ruhi Anjum, Saman Mehmood, Mariya Soban, Moniza Mujtaba, Khair Bux, Syed Tarique Moin, Mohammad Tanweer, Sarath Chandra Dantu, Alessandro Pandini, Junqi Yin",
+      "venue": "Journal of Chemical Information and Modeling",
+      "type": "Article",
+      "citations": 64,
+      "domains": [
+        "Generative AI"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Using GANs with adaptive training data to search for new molecules",
+      "year": 2021,
+      "authors": "Andrew E. Blanchard, Christopher B. Stanley, Debsindhu Bhowmik",
+      "venue": "Journal of Cheminformatics",
+      "type": "Article",
+      "citations": 90,
+      "domains": [
+        "Generative AI",
+        "Molecular Design"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Characterizing KRAS Membrane Structures by Data-Driven Molecular Docking",
+      "year": 2021,
+      "authors": "Christopher B. Stanley, Que N. Van, Frank Heinrich, Mathias Lösche, Debsindhu Bhowmik, Arvind Ramanathan, César A. López, Sandrasegaram Gnanakaran, Dwight V. Nissley, Andrew G. Stephen",
+      "venue": "Biophysical Journal",
+      "type": "Article",
+      "citations": 0,
+      "domains": [
+        "Drug Discovery",
+        "Computational Biophysics"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Supercomputer-Based Ensemble Docking Drug Discovery Pipeline with Application to Covid-19",
+      "year": 2020,
+      "authors": "Atanu Acharya, Rupesh Agarwal, Matthew B. Baker, Jerome Y. Baudry, Debsindhu Bhowmik, Swen Boehm, Kendall Byler, Sirui Chen, Leighton Coates, Connor J. Cooper, Omar Demerdash, Isabella Daidone",
+      "venue": "Journal of Chemical Information and Modeling",
+      "type": "Article",
+      "citations": 222,
+      "domains": [
+        "Drug Discovery",
+        "HPC"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Uncovering a membrane-distal conformation of KRAS available to recruit RAF to the plasma membrane",
+      "year": 2020,
+      "authors": "Que N. Van, César A. López, Marco Tonelli, Troy E. Taylor, Ben Niu, Christopher B. Stanley, Debsindhu Bhowmik, Timothy H. Tran, Peter H. Frank, Simon A. J. Messing, Patrick Alexander, Daniel Scott",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "type": "Article",
+      "citations": 61,
+      "domains": [
+        "Computational Biophysics"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Structure-based enzyme engineering improves donor-substrate recognition of Arabidopsis thaliana glycosyltransferases",
+      "year": 2020,
+      "authors": "Aishat M. Akere, Serena H. Chen, Xiaohan Liu, Yang‐Er Chen, Sarath Chandra Dantu, Alessandro Pandini, Debsindhu Bhowmik, Shozeb M Haider",
+      "venue": "Biochemical Journal",
+      "type": "Article",
+      "citations": 54,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "ProtTrans: Towards Cracking the Language of Life's Code Through Self-Supervised Deep Learning and High Performance Computing",
+      "year": 2020,
+      "authors": "Ahmed Elnaggar, Michael Heinzinger, Christian Dallago, Ghalia Rihawi, Yu Wang, Llion Jones, Tom Gibbs, Tamas Feher, Christoph M. Angerer, Martin Steinegger, Debsindhu Bhowmik, Burkhard Rost",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "citations": 526,
+      "domains": [
+        "Protein AI",
+        "HPC"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "ProtTrans: Towards Cracking the Language of Life’s Code Through Self-Supervised Learning",
+      "year": 2020,
+      "authors": "Ahmed Elnaggar, Michael Heinzinger, Christian Dallago, Ghalia Rehawi, Yu Wang, Llion Jones, Tom Gibbs, Tamas Feher, Christoph M. Angerer, Martin Steinegger, Debsindhu Bhowmik, Burkhard Rost",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "type": "Preprint",
+      "citations": 443,
+      "domains": [
+        "Protein AI"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Distinct Structural Flexibility within SARS-CoV-2 Spike Protein Reveals Potential Therapeutic Targets",
+      "year": 2020,
+      "authors": "Serena H. Chen, M. Todd Young, John P. Gounley, Christopher B. Stanley, Debsindhu Bhowmik",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "type": "Preprint",
+      "citations": 11,
+      "domains": [
+        "Drug Discovery",
+        "Protein AI"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Deep Generative Model Driven Protein Folding Simulations",
+      "year": 2020,
+      "authors": "Heng Ma, Debsindhu Bhowmik, Hyungro Lee, Matteo Turilli, Young Michael, Shantenu Jha, Ramanathan Arvind",
+      "venue": "Advances in Parallel Computing",
+      "type": "Book-Chapter",
+      "citations": 10,
+      "domains": [
+        "Generative AI",
+        "Protein AI"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Biochemical and structural analyses reveal that the tumor suppressor neurofibromin (NF1) forms a high-affinity dimer",
+      "year": 2020,
+      "authors": "Mukul Sherekar, Sae‐Won Han, Rodolfo Ghirlando, Simon A. J. Messing, Matthew R. Drew, Dana Rabara, Timothy J. Waybright, Puneet Juneja, Hugh O’Neill, Christopher B. Stanley, Debsindhu Bhowmik, Arvind Ramanathan",
+      "venue": "Journal of Biological Chemistry",
+      "type": "Article",
+      "citations": 52,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Biochemical and structural analyses reveal that the tumor suppressor neurofibromin (NF1) forms a high-affinity dimer",
+      "year": 2019,
+      "authors": "Mukul Sherekar, Sae‐Won Han, Rodolfo Ghirlando, Simon A. J. Messing, Matthew R. Drew, Dana Rabara, Timothy J. Waybright, Puneet Juneja, Hugh O’Neill, Christopher B. Stanley, Debsindhu Bhowmik, Arvind Ramanathan",
+      "venue": "Journal of Biological Chemistry",
+      "type": "Article",
+      "citations": 47,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Visual Analytics for Deep Embeddings of Large Scale Molecular Dynamics Simulations",
+      "year": 2019,
+      "authors": "Junghoon Chae, Debsindhu Bhowmik, Heng Ma, Arvind Ramanathan, Chad Allen Steed",
+      "venue": "IEEE International Conference on Big Data (BigData)",
+      "type": "Conference-Paper",
+      "citations": 7,
+      "domains": [
+        "Computational Biophysics"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "DeepDriveMD: Deep-Learning Driven Adaptive Molecular Simulations for Protein Folding",
+      "year": 2019,
+      "authors": "Hyungro Lee, Matteo Turilli, Shantenu Jha, Debsindhu Bhowmik, Heng Ma, Arvind Ramanathan",
+      "venue": "IEEE/ACM Workshop on Deep Learning on Supercomputers (DLS)",
+      "type": "Conference-Paper",
+      "citations": 111,
+      "domains": [
+        "Protein AI"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Abstract 3373: Identification of KRAS membrane bound states using an integrated computational and experimental approach",
+      "year": 2019,
+      "authors": "Andrew G. Stephen, Animesh Agarwal, Angel Enrique Garcia, Gnana S. Gnanakaran, Jeevapani Jayaranga Hettige, Chris Neale, Timothy S. Travers, Harsh Bhatia, Peer‐Timo Bremer, Tim S. Carpenter, Jim Glosli, Helgi I. Ingólfsson",
+      "venue": "Cancer Research",
+      "type": "Conference-Abstract",
+      "citations": 0,
+      "domains": [
+        "Computational Biophysics"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Abstract 3373: Identification of KRAS membrane bound states using an integrated computational and experimental approach",
+      "year": 2019,
+      "authors": "Andrew G. Stephen, Animesh Agarwal, Angel Enrique Garcia, Gnana S. Gnanakaran, Jeevapani Jayaranga Hettige, Christopher M. U. Neale, Timothy S. Travers, Harsh Bhatia, Peer‐Timo Bremer, Tim S. Carpenter, Jim Glosli, Helgi I. Ingólfsson",
+      "venue": "Bioinformatics, Convergence Science, and Systems Biology",
+      "type": "Conference-Abstract",
+      "citations": 0,
+      "domains": [
+        "Computational Biophysics"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Towards Native Execution of Deep Learning on a Leadership-Class HPC System",
+      "year": 2019,
+      "authors": "Srikanth B. Yoginath, Maksudul Alam, Arvind Ramanathan, Debsindhu Bhowmik, Nouamane Laanait, Kalyan S. Perumalla",
+      "venue": "IEEE International Symposium on Parallel & Distributed Processing, Workshops and Phd Forum",
+      "type": "Conference-Paper",
+      "citations": 9,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Towards Exascale Bio-molecular Simulations with Artificial Intelligence Workflows",
+      "year": 2019,
+      "authors": "Arvind Ramanathan, Debsindhu Bhowmik, Heng Ma, M. Todd Young, Christopher B. Stanley",
+      "venue": "Bulletin of the American Physical Society",
+      "type": "Conference-Abstract",
+      "citations": 1,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Mechanism of glucocerebrosidase activation and dysfunction in Gaucher disease unraveled by molecular dynamics and deep learning",
+      "year": 2019,
+      "authors": "Raquel Romero, Arvind Ramanathan, Tony Yuen, Debsindhu Bhowmik, Mehr Mathew, Lubna Bashir Munshi, Seher Javaid, Madison Bloch, Daria Lizneva, Alina Rahimova, Ayesha Khan, Charit Taneja",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "type": "Article",
+      "citations": 79,
+      "domains": [
+        "Computational Biophysics"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Structural Fluctuations in Rhodopsin Activation Revealed by Neutron Scattering",
+      "year": 2019,
+      "authors": "Suchithranga M.D.C. Perera, Udeep Chawla, Utsab R. Shrestha, Debsindhu Bhowmik, Струц Андрей Владимирович, Shuo Qian, Xiang-qiang Chu, Michael F. Brown",
+      "venue": "Biophysical Journal",
+      "type": "Article",
+      "citations": 0,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Dynamical disparity between hydration shell water and RNA in a hydrated RNA system",
+      "year": 2018,
+      "authors": "Debsindhu Bhowmik, Panchapakesan Ganesh, Bobby G. Sumpter, Monojoy Goswami",
+      "venue": "Physical review. E",
+      "type": "Article",
+      "citations": 7,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Deep clustering of protein folding simulations",
+      "year": 2018,
+      "authors": "Debsindhu Bhowmik, Shang Bing Gao, M. Todd Young, Arvind Ramanathan",
+      "venue": "BMC Bioinformatics",
+      "type": "Article",
+      "citations": 93,
+      "domains": [
+        "Protein AI"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Small-Angle Neutron Scattering Reveals Energy Landscape for Rhodopsin Photoactivation",
+      "year": 2018,
+      "authors": "Suchithranga M.D.C. Perera, Udeep Chawla, Utsab R. Shrestha, Debsindhu Bhowmik, Струц Андрей Владимирович, Shuo Qian, Xiang-qiang Chu, Michael F. Brown",
+      "venue": "The Journal of Physical Chemistry Letters",
+      "type": "Article",
+      "citations": 23,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "A comparative study of solvent dynamics in Choline Bromide aqueous solution using combination of neutron scattering technique and molecular dynamics simulation",
+      "year": 2018,
+      "authors": "Debsindhu Bhowmik",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "citations": 0,
+      "domains": [
+        "Computational Biophysics",
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Deep diving into the comparative study of Choline dynamics using molecular dynamics simulation and neutron scattering technique",
+      "year": 2018,
+      "authors": "Debsindhu Bhowmik",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "citations": 0,
+      "domains": [
+        "Computational Biophysics",
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Influence of molecular shape on self-diffusion under severe confinement: A molecular dynamics study",
+      "year": 2018,
+      "authors": "Indu Dhiman, Utsab R. Shrestha, Debsindhu Bhowmik, David R. Cole, Siddharth S. Gautam",
+      "venue": "Chemical Physics",
+      "type": "Article",
+      "citations": 9,
+      "domains": [
+        "Generative AI",
+        "Computational Biophysics"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Identifying Metastable States of Protein Folding with Deep Clustering Techniques",
+      "year": 2018,
+      "authors": "Debsindhu Bhowmik, Arvind Ramanathan",
+      "venue": "Biophysical Journal",
+      "type": "Article",
+      "citations": 2,
+      "domains": [
+        "Protein AI"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "scientific-ai",
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Effect of molecular shape on rotation under severe confinement",
+      "year": 2018,
+      "authors": "Indu Dhiman, Debsindhu Bhowmik, Utsab R. Shrestha, David R. Cole, Siddharth S. Gautam",
+      "venue": "Chemical Engineering Science",
+      "type": "Article",
+      "citations": 17,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "An automated analysis workflow for optimization of force-field parameters using neutron scattering data",
+      "year": 2017,
+      "authors": "Vickie E. Lynch, Jose M. Borreguero, Debsindhu Bhowmik, Panchapakesan Ganesh, Bobby G. Sumpter, Thomas E. Proffen, Monojoy Goswami",
+      "venue": "Journal of Computational Physics",
+      "type": "Article",
+      "citations": 12,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Ligand-induced dynamical change of G-protein-coupled receptor revealed by neutron scattering",
+      "year": 2017,
+      "authors": "Utsab R. Shrestha, Debsindhu Bhowmik, Eugene Mamontov, Xiang-qiang Chu",
+      "venue": "Bulletin of the American Physical Society",
+      "type": "Conference-Abstract",
+      "citations": 0,
+      "domains": [
+        "Generative AI",
+        "Protein AI",
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Balance between Protein Softness and Rigidity Assessed by Inelastic X-ray Scattering",
+      "year": 2017,
+      "authors": "Utsab R. Shrestha, Debsindhu Bhowmik, Kurt W. Van Delinder, Eugene Mamontov, Hugh O’Neill, Qiu Zhang, Ahmet Alatas, Xiang-qiang Chu",
+      "venue": "Biophysical Journal",
+      "type": "Article",
+      "citations": 0,
+      "domains": [
+        "Protein AI",
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Collective Excitations in Protein as a Measure of Balance Between its Softness and Rigidity",
+      "year": 2017,
+      "authors": "Utsab R. Shrestha, Debsindhu Bhowmik, Kurt W. Van Delinder, Eugene Mamontov, Hugh O’Neill, Qiu Zhang, Ahmet Alatas, Xiang-qiang Chu",
+      "venue": "The Journal of Physical Chemistry B",
+      "type": "Article",
+      "citations": 5,
+      "domains": [
+        "Protein AI"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Quasi-elastic Neutron Scattering Reveals Ligand-Induced Protein Dynamics of a G-Protein-Coupled Receptor",
+      "year": 2016,
+      "authors": "Utsab R. Shrestha, Suchithranga M.D.C. Perera, Debsindhu Bhowmik, Udeep Chawla, Eugene Mamontov, Michael F. Brown, Xiang-qiang Chu",
+      "venue": "The Journal of Physical Chemistry Letters",
+      "type": "Article",
+      "citations": 36,
+      "domains": [
+        "Generative AI",
+        "Protein AI",
+        "Computational Biophysics",
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Enhanced Dynamics of Hydrated tRNA on Nanodiamond Surfaces: A Combined Neutron Scattering and MD Simulation Study",
+      "year": 2016,
+      "authors": "Gurpreet K. Dhindsa, Debsindhu Bhowmik, Monojoy Goswami, Hugh O’Neill, Eugene Mamontov, Bobby G. Sumpter, Liang Hong, Panchapakesan Ganesh, Xiang-qiang Chu",
+      "venue": "The Journal of Physical Chemistry B",
+      "type": "Article",
+      "citations": 22,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "polymers",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Effect of Nanodiamond surfaces on Drug Delivery Systems",
+      "year": 2016,
+      "authors": "Debsindhu Bhowmik, Gurpreet K. Dhindsa, Utsab R. Shrestha, Eugene Mamontov, Xiang-qiang Chu",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "citations": 0,
+      "domains": [
+        "Drug Discovery"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "polymers"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Behavior of aqueous Tetrabutylammonium bromide - a combined approach of microscopic simulation and neutron scattering",
+      "year": 2016,
+      "authors": "Debsindhu Bhowmik",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "citations": 2,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Slow Domain Motions of an Oligomeric Protein from Deep-Sea Hyperthermophile probed by Neutron Spin Echo",
+      "year": 2016,
+      "authors": "Debsindhu Bhowmik, Utsab R. Shrestha, Gurpreet K. Dhindsa, Melissa A. Sharp, Laura Roxana Stingaciu, Xiang-qiang Chu",
+      "venue": "Bulletin of the American Physical Society",
+      "type": "Conference-Abstract",
+      "citations": 2,
+      "domains": [
+        "Protein AI",
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "\\textbf{Effects of pressure on the dynamics of a hyperthermophilic protein revealed by quasielastic neutron scattering}",
+      "year": 2016,
+      "authors": "Utsab R. Shrestha, Debsindhu Bhowmik, John R. D. Copley, M. Tyagi, Juscelino Batista Leão, Xiang-qiang Chu",
+      "venue": "Bulletin of the American Physical Society",
+      "type": "Conference-Abstract",
+      "citations": 1,
+      "domains": [
+        "Protein AI",
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Single Chain Dynamic Structure Factor of Linear Polymers in an All-Polymer Nano-Composite",
+      "year": 2016,
+      "authors": "Arantxa Arbe, José A. Pomposo, Isabel Asenjo‐Sanz, Debsindhu Bhowmik, Oxana Ivanova, Joachim Kohlbrecher, Juan Colmenero",
+      "venue": "Macromolecules",
+      "type": "Article",
+      "citations": 54,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Neutron Scattering Reveals Protein Fluctuations in GPCR Activation",
+      "year": 2016,
+      "authors": "Suchithranga M.D.C. Perera, Utsab R. Shrestha, Debsindhu Bhowmik, Udeep Chawla, Струц Андрей Владимирович, Xiang-qiang Chu, Michael F. Brown",
+      "venue": "Biophysical Journal",
+      "type": "Article",
+      "citations": 2,
+      "domains": [
+        "Protein AI",
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Effects of pressure on the dynamics of an oligomeric protein from deep-sea hyperthermophile",
+      "year": 2015,
+      "authors": "Utsab R. Shrestha, Debsindhu Bhowmik, John R. D. Copley, Madhusudan Tyagi, Juscelino Batista Leão, Xiang-qiang Chu",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "type": "Article",
+      "citations": 39,
+      "domains": [
+        "Protein AI"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Small-angle neutron and X-ray scattering reveal conformational changes in rhodopsin activation",
+      "year": 2015,
+      "authors": "Utsab R. Shrestha, Debsindhu Bhowmik, Suchitrhanga M.C.D. Perera, Udeep Chawla, Струц Андрей Владимирович, Vito Graziono, Sai Venkatesh Pingali, William T. Heller, Shuo Qian, Michael F. Brown, Xiang-qiang Chu",
+      "venue": "Bulletin of the American Physical Society",
+      "type": "Conference-Abstract",
+      "citations": 0,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Effect of Nanodiamond Surfaces on tRNA Dynamics Studied by Neutron Scattering and MD Simulations",
+      "year": 2015,
+      "authors": "Gurpreet K. Dhindsa, Debsindhu Bhowmik, Panchapakesan Ganesh, Monojoy Goswami, Vadym N. Mochalin, Hugh O’Neill, Yury G. Gogotsi, Eugene Mamontov, Xiang-qiang Chu",
+      "venue": "Bulletin of the American Physical Society",
+      "type": "Conference-Abstract",
+      "citations": 0,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "polymers",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Rhodopsin Photoactivation Dynamics Revealed by Quasi-Elastic Neutron Scattering",
+      "year": 2015,
+      "authors": "Debsindhu Bhowmik, Utsab R. Shrestha, Suchhithranga M. C. D. Perera, Udeep Chawla, Eugene Mamontov, Michael F. Brown, Xiang-qiang Chu",
+      "venue": "Bulletin of the American Physical Society",
+      "type": "Conference-Abstract",
+      "citations": 0,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Small Angle Neutron and X-Ray Scattering Reveal Conformational Differences in Detergents Affecting Rhodopsin Activation",
+      "year": 2015,
+      "authors": "Utsab R. Shrestha, Debsindhu Bhowmik, Suchithranga M.D.C. Perera, Udeep Chawla, Струц Андрей Владимирович, Vito Graziano, Shuo Qian, William T. Heller, Michael F. Brown, Xiang-qiang Chu",
+      "venue": "Biophysical Journal",
+      "type": "Article",
+      "citations": 5,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "polymers",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Probing the Domain Motions of an Oligomeric Protein from Deep-Sea Hyperthermophile by Neutron Spin Echo",
+      "year": 2015,
+      "authors": "Debsindhu Bhowmik, Gurpreet K. Dhindsa, Andrew J. Rusek, Kurt W. Van Delinder, Utsab R. Shrestha, Joseph D. Ng, Melissa A. Sharp, Laura Roxana Stingaciu, Xiang-qiang Chu",
+      "venue": "Biophysical Journal",
+      "type": "Article",
+      "citations": 5,
+      "domains": [
+        "Protein AI",
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Rhodopsin Photoactivation Dynamics Revealed by Quasi-Elastic Neutron Scattering",
+      "year": 2015,
+      "authors": "Debsindhu Bhowmik, Utsab R. Shrestha, Suchithranga M.D.C. Perera, Udeep Chawla, Eugene Mamontov, Michael F. Brown, Xiang-qiang Chu",
+      "venue": "Biophysical Journal",
+      "type": "Article",
+      "citations": 4,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "biophysics",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Aqueous solutions of tetraalkylammonium halides: ion hydration, dynamics and ion–ion interactions in light of steric effects",
+      "year": 2014,
+      "authors": "Debsindhu Bhowmik, Natalie Malikova, Guillaume Mériguet, Olivier Bernard, J. Teixeira, Pierre Turq",
+      "venue": "Physical Chemistry Chemical Physics",
+      "type": "Article",
+      "citations": 70,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Investigation of a Nanocomposite of 75 wt % Poly(methyl methacrylate) Nanoparticles with 25 wt % Poly(ethylene oxide) Linear Chains: A Quasielatic Neutron Scattering, Calorimetric, and WAXS Study",
+      "year": 2014,
+      "authors": "Debsindhu Bhowmik, José A. Pomposo, Fanni Jurànyi, Victoria García Sakai, Michaela Zamponi, Arantxa Arbe, Juan Colmenero",
+      "venue": "Macromolecules",
+      "type": "Article",
+      "citations": 28,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Microscopic Dynamics in Nanocomposites of Poly(ethylene oxide) and Poly(methyl methacrylate) Soft Nanoparticles: A Quasi-Elastic Neutron Scattering Study",
+      "year": 2013,
+      "authors": "Debsindhu Bhowmik, José A. Pomposo, Fanni Jurànyi, Victoria García Sakai, Michaela Zamponi, Yixi Su, Arantxa Arbe, Juan Colmenero",
+      "venue": "Macromolecules",
+      "type": "Article",
+      "citations": 42,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Study of tetrabutylammonium bromide in aqueous solution by neutron scattering",
+      "year": 2012,
+      "authors": "Debsindhu Bhowmik, Natalie Malikova, J. Teixeira, Guillaume Mériguet, Olivier Bernard, Pierre Turq, Wolfgang Häußler",
+      "venue": "The European Physical Journal Special Topics",
+      "type": "Article",
+      "citations": 12,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Aqueous solutions of ionenes: interactions and counterion specific effects as seen by neutron scattering",
+      "year": 2012,
+      "authors": "Natalie Malikova, Sašo Čebašek, Vincent Glenisson, Debsindhu Bhowmik, Géraldine Carrot, Vojko Vlachy",
+      "venue": "Physical Chemistry Chemical Physics",
+      "type": "Article",
+      "citations": 45,
+      "domains": [
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Dynamics of polymer / polymer nano-composites",
+      "year": 2012,
+      "authors": "Debsindhu Bhowmik",
+      "venue": "DIGITAL.CSIC (Spanish National Research Council (CSIC))",
+      "type": "Conference-Paper",
+      "citations": 0,
+      "domains": [
+        "Other"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Study of microscopic dynamics of complex ﬂuids containing charged hydrophobic species by neutron scattering coupled with molecular dynamics simulations",
+      "year": 2011,
+      "authors": "Debsindhu Bhowmik",
+      "venue": "",
+      "type": "Preprint",
+      "citations": 5,
+      "domains": [
+        "Computational Biophysics",
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    },
+    {
+      "title": "Etude de la dynamique d'ions hydrophobes en solutions aqueuses par diffusion de neutrons et par simulation numérique",
+      "year": 2011,
+      "authors": "Debsindhu Bhowmik",
+      "venue": "HAL",
+      "type": "Dissertation",
+      "citations": 0,
+      "domains": [
+        "Generative AI",
+        "Neutron/X-ray"
+      ],
+      "methods": [],
+      "corresponding_author": false,
+      "themes": [
+        "polymers",
+        "experiments"
+      ],
+      "theme_assignment": "reviewed-title"
+    }
+  ]
+}

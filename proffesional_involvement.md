@@ -1,13 +1,20 @@
 ---
 layout: page
-title: Debsindhu Bhowmik
-subtitle: Computational Scientist | Oak Ridge National Laboratory  
-use-site-title: true
+title: "Professional & Editorial Service"
+subtitle: "Editorial responsibilities and peer review"
+section: "Engagement"
+permalink: /proffesional_involvement/
+hero_image: /assets/img/science-computing.webp
 ---
+
+<div class="editorial-grid scientific-editorial-grid"><article class="editorial-card"><img src="/assets/img/editorial-scientific.webp" alt="Conceptual scientific illustration of a manuscript linking molecular science, physical modeling and computational research" loading="lazy"><div><h3>Editorial service</h3><p>Frontiers associate editor appointments in biological modeling and simulation and bioinformatics.</p><p><a href="/profile/">View appointments</a></p></div></article>
+<article class="editorial-card"><img src="/assets/img/peer-review-scientific.webp" alt="Conceptual scientific illustration of a manuscript under scrutiny, molecular structure and model validation" loading="lazy"><div><h3>Peer review</h3><p>Supporting scientific rigor and reproducibility through evaluation of research across computational science, physics, chemistry and biology.</p><p><a href="/media_honors/#honors">2025 Peer Reviewer Award</a></p></div></article></div>
+
+<p class="illustration-note">Conceptual scientific illustrations of editorial service and peer review.</p>
 
 ### **Reviewing activities** (showing only publicly viewable)  
 * #### **External database** (showing only publicly viewable)             
-    - [Publons](https://publons.com/researcher/1194490/debsindhu-bhowmik/) <a href="https://publons.com/researcher/1194490/debsindhu-bhowmik/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Publons_logo.png" height="20"></a>        
+    - [Publons](https://publons.com/researcher/1194490/debsindhu-bhowmik/)        
 
 * #### **Editor** (showing only publicly viewable)   
     - [Frontiers in Protein Bioinformatics, Frontiers](https://www.frontiersin.org/journals/bioinformatics/sections/protein-bioinformatics) (Associate Editor)    
@@ -38,7 +45,7 @@ use-site-title: true
     - [IEEE Journal of Biomedical and Health Informatics](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221020)  
 
 
-### **Proffessional societies**
+### **Professional societies**
 - [Biophysical Society](https://www.biophysics.org/) (BPS)  
 - [American Physical Society](https://www.aps.org/) (APS)  
 - [Neutron Scattering Society of America](https://neutronscattering.org/) (NSSA)    
