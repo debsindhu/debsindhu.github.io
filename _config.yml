@@ -118,16 +118,17 @@ share-links-active:
 
 # --- Web Statistics Section --- #
 
-# Fill in your Google Analytics gtag.js ID to track your website using gtag
-gtag: "UA-125400111-1"
-# Set a GA4 web-stream Measurement ID (G-...) here to enable current analytics.
-google_analytics_ga4: ""
+# Google Analytics 4 (GA4)
+# Property: Debsindhu Bhowmik - GA4
+# Property ID: 312872434
+google_analytics_ga4: "G-L6WDM2VP60"
 
-# Fill in your Google Analytics ID to track your website using GA
-google_analytics: "UA-125400111-1"
+# Legacy Universal Analytics (disabled)
+# gtag: "UA-125400111-1"
+# google_analytics: "UA-125400111-1"
 
-# Google Tag Manager ID
-#gtm: ""
+# Google Tag Manager (optional)
+# gtm: ""
 
 # Matomo (aka Piwik) Web statistics
 # Uncomment the following section to enable Matomo. The opt-out parameter controls
